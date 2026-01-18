@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;600;800&display=swap");
+
+body {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 14px;
+  @apply bg-[#fafafa] dark:bg-[#202c37] text-[#111517] dark:text-white;
+}
+
+html,
+body {
+  @apply bg-[#fafafa] text-[#111517];
+}
+
+html.dark,
+html.dark body {
+  @apply bg-[#202c37] text-white;
+}
