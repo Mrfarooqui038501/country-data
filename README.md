@@ -1,16 +1,165 @@
-# React + Vite
+# 🌍 Where in the World?
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern REST Countries Explorer built with React, Tailwind CSS, and Material UI, allowing users to explore countries worldwide with search, filters, sorting, pagination, and dark mode support.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```
+https://react-country-project-arman.netlify.app/
 
-## React Compiler
+## 📸 Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Light & Dark Mode
+- Responsive (Mobile / Tablet / Desktop)
+- Country cards & detailed view
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🌐 Country Exploration
+- View all countries with flag, population, region & capital
+- Click on a country to view detailed information
+
+### 🔍 Search & Filters
+- Search countries by name
+- Filter by Region
+- Conditional Sub-Region filter (appears only when applicable)
+- Sort countries by:
+  - Population
+  - Area
+
+### 📄 Pagination
+- Prev / Next pagination
+- Total page count display
+- Pagination resets on filter/search change
+
+### 🌙 Dark Mode
+- Global dark/light theme toggle
+- Theme persists using `localStorage`
+- Works across all pages & components
+
+### 📱 Fully Responsive
+- Mobile-first design
+- Optimized layout for small screens
+- Desktop grid layout for better readability
+
+## 🛠️ Tech Stack
+
+| Technology | Usage |
+|------------|-------|
+| React (Vite) | Frontend framework |
+| React Router | Routing |
+| Tailwind CSS | Styling & responsive design |
+| Material UI (MUI) | Card components |
+| REST Countries API | Data source |
+| React Icons | Theme icons |
+| Context API | Theme management |
+
+## 📂 Project Structure
+
+```
+src/
+├── components/
+│   ├── CountryCard.jsx
+│   ├── Header.jsx
+│   ├── SearchBar.jsx
+│   ├── RegionFilter.jsx
+│   ├── SubRegionFilter.jsx
+│   └── SortSelect.jsx
+│
+├── context/
+│   └── ThemeContext.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│   └── CountryDetails.jsx
+│
+├── services/
+│   └── countriesAPI.js
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## 🔗 API Reference
+
+**REST Countries API**
+
+```
+https://restcountries.com/v3.1/all
+https://restcountries.com/v3.1/alpha/{code}
+```
+
+**Fields used:**
+- name
+- flags
+- region
+- subregion
+- population
+- area
+- capital
+- borders
+- currencies
+- languages
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/Mrfarooqui038501/country-data.git
+```
+
+### 2️⃣ Navigate to the project
+
+```bash
+cd rest-countries-app
+```
+
+### 3️⃣ Install dependencies
+
+```bash
+npm install
+```
+
+### 4️⃣ Start development server
+
+```bash
+npm run dev
+```
+
+App will run on:
+
+```
+http://localhost:5173
+```
+
+## 🧠 Key Learnings
+
+- Conditional UI rendering (Sub-Region filter)
+- Global state management using Context API
+- Dark mode with Tailwind + localStorage
+- Sorting & pagination logic
+- Responsive layouts with Tailwind & MUI
+- API data handling and edge cases
+
+## 📌 Future Improvements
+
+- Skeleton loaders
+- Infinite scroll option
+- Favorites / bookmarks
+- Unit & integration tests
+- Accessibility improvements (ARIA)
+
+## 👤 Author
+
+**Arman Farooqui**  
+Frontend / Full-Stack Developer
+
+- 💼 React | JavaScript | Tailwind | Node
+- 💻 GitHub: https://github.com/Mrfarooqui038501/country-data
+- 🔗 LinkedIn: www.linkedin.com/in/armanfarooqui038501
+
+---
+
+⭐ If you found this project helpful, please consider giving it a star!
